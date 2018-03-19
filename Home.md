@@ -1,6 +1,6 @@
 Projekt aplikacji internetowej do zarządzania kadrą pracowniczą.
 
-W składzie:
+Drużyna:
 
 * Tomasz Król
 * Anna Hinz
